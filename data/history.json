@@ -1,15 +1,9 @@
 {
   "symbol": "300308.SZ",
   "currency": "CNY",
-  "fetchedAtUtc": "2026-12-02T04:28:24+00:00",
+  "fetchedAtUtc": "2026-12-03T09:02:07+00:00",
   "basis": "A 股每日收盘价 × 当日公司总股本；股本变动按披露日期处理。",
   "points": [
-    {
-      "date": "2026-03-10",
-      "close": 547.0,
-      "shares": 1111118334,
-      "marketCapYi": 6077.8173
-    },
     {
       "date": "2026-03-11",
       "close": 554.68,
@@ -1086,9 +1080,15 @@
     },
     {
       "date": "2026-12-02",
-      "close": 499.88,
+      "close": 494.61,
       "shares": 1177909641,
-      "marketCapYi": 5888.1347
+      "marketCapYi": 5826.0589
+    },
+    {
+      "date": "2026-12-03",
+      "close": 484.13,
+      "shares": 1177909641,
+      "marketCapYi": 5702.6139
     }
   ],
   "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300308%2Cday%2C%2C%2C180%2C"
