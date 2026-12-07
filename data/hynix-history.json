@@ -1,7 +1,7 @@
 {
   "symbol": "SKHY",
   "currency": "USD",
-  "fetchedAtUtc": "2026-12-04T15:57:13+00:00",
+  "fetchedAtUtc": "2026-12-07T20:45:52+00:00",
   "basis": "SKHY ADR 每日收盘价 × 固定发行后普通股数 ÷ 0.1。",
   "points": [
     {
@@ -624,9 +624,15 @@
     },
     {
       "date": "2026-12-04",
-      "close": 131.11,
+      "close": 132.32,
       "shares": 728865500,
-      "marketCapYi": 9556.1556
+      "marketCapYi": 9644.3483
+    },
+    {
+      "date": "2026-12-07",
+      "close": 124.76,
+      "shares": 728865500,
+      "marketCapYi": 9093.326
     }
   ],
   "source": "https://query1.finance.yahoo.com/v8/finance/chart/SKHY?interval=1d&range=6mo"
