@@ -1,12 +1,12 @@
 {
   "symbol": "300308.SZ",
   "currency": "CNY",
-  "price": 445.0,
-  "marketCapYi": 5216.54,
+  "price": 457.99,
+  "marketCapYi": 5368.82,
   "shares": 1172256578,
-  "quoteTime": "2026-12-16 16:14:30",
+  "quoteTime": "2026-12-17 16:14:27",
   "timezone": "Asia/Shanghai",
-  "fetchedAtUtc": "2026-12-16T17:57:23+00:00",
+  "fetchedAtUtc": "2026-12-17T14:21:48+00:00",
   "source": "https://qt.gtimg.cn/q=sz300308",
   "marketCapMethod": "总市值采用 A 股报价 × 公司总股本；行情接口可能延迟。",
   "notice": "公开行情接口可能延迟或中断；报价时间以接口返回值为准。"
