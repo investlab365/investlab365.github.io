@@ -1,0 +1,27 @@
+.pe-history {
+  --ink: #182b27;
+  --muted: #536861;
+  --border: #dce8e1;
+  --pe: #176cb0;
+  --low: #11785d;
+  --high: #b34c51;
+  margin-bottom: 18px;
+}
+.pe-history a { color: #0d6557; text-decoration: underline; text-underline-offset: .2em; }
+.pe-history .card { padding: clamp(14px, 3vw, 29px); border: 1px solid var(--border); border-radius: 16px; background: #fff; }
+.pe-history .toolbar, .pe-history .metrics, .pe-history .legend { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.pe-history .toolbar { justify-content: space-between; align-items: start; }
+.pe-history .metric { margin: 0; }
+.pe-history .metric dt, .pe-history .range { color: var(--muted); font-size: .875rem; }
+.pe-history .metric dd { margin: 1px 0 0; font-size: clamp(1.55rem, 5vw, 2rem); font-weight: 700; font-variant-numeric: tabular-nums; }
+.pe-history select { margin-left: 5px; border: 1px solid var(--border); border-radius: 8px; padding: 7px 10px; background: #f8fbf9; color: var(--ink); font: inherit; }
+.pe-history .chart { position: relative; margin: 14px 0 12px; }
+.pe-history canvas { display: block; width: 100%; height: clamp(245px, 46vw, 380px); }
+.pe-history canvas:focus-visible { outline: 2px solid var(--pe); border-radius: 4px; }
+.pe-history output { pointer-events: none; position: absolute; top: 8px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px; background: #fff; font-size: .875rem; box-shadow: 0 3px 10px #182b2715; white-space: nowrap; }
+.pe-history .legend { margin: 0; padding: 0; list-style: none; font-size: .875rem; }
+.pe-history .legend li { display: flex; align-items: center; gap: 7px; color: var(--series); }
+.pe-history .legend li::before { content: ""; width: 20px; border-top: 2px dashed currentColor; }
+.pe-history .legend li:first-child::before { border-top-style: solid; }
+.pe-history .notes { margin: 18px 0 0; color: var(--muted); font-size: .875rem; line-height: 1.65; }
+.pe-history .notes p { margin: 0 0 5px; }

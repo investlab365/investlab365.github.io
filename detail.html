@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#f6f8f6">
   <title>个股估值研究 · 估值笔记</title>
   <link rel="stylesheet" href="./styles.css?v=20260927v">
+  <link rel="stylesheet" href="./pe-history.css?v=1">
 </head>
 <body>
   <div class="shell">
@@ -16,6 +17,7 @@
         <a href="./index.html">市场总览</a>
         <a class="selected" href="#valuation">个股详情</a>
         <a href="#cap-chart">市值与区间</a>
+        <a id="stock-pe-nav" href="#stock-pe-section" hidden>历史 PE</a>
         <a href="#heatmap-section">盈利 × PE</a>
         <a href="#data-method">数据口径</a>
       </nav>
@@ -36,6 +38,10 @@
       </div>
       <section class="section-head" id="cap-chart"><div><span class="eyebrow">02 / MARKET CAP & VALUATION</span><h2>总市值与估值区间</h2></div><span id="chart-unit" class="section-tag"></span></section>
       <section class="panel history-panel"><div class="panel-title"><div><h3 id="chart-title">行情总市值走势</h3><p>市场曲线与估值下沿、基准估值、估值上沿三条研究线，共用同一坐标轴。</p></div><div class="chart-controls"><button type="button" data-range="1M">1个月</button><button type="button" data-range="3M" class="selected">3个月</button><button type="button" data-range="6M">6个月</button></div></div><div class="history-legend"><span><i class="line-key"></i> <span id="market-legend">行情总市值</span></span><span id="legend-low"><i class="low-key"></i> 估值下沿</span><span id="legend-base"><i class="base-key"></i> 基准估值</span><span id="legend-high"><i class="high-key"></i> 估值上沿</span></div><div class="history-wrap"><svg id="market-history-chart" viewBox="0 0 900 380" role="img" aria-label="行情总市值与三档研究估值线"></svg><div id="history-tooltip" class="history-tooltip" hidden></div></div><p id="history-status" class="fine-print">正在获取历史收盘数据…</p></section>
+      <section id="stock-pe-section" aria-labelledby="stock-pe-title" hidden>
+        <div class="section-head"><h2 id="stock-pe-title">历史市盈率与分位</h2></div>
+        <div class="pe-history" data-pe-chart="300308.SZ"></div>
+      </section>
       <div class="content-grid">
         <section class="panel profit-panel"><div class="panel-title"><div><span class="eyebrow">QUARTERLY PROFIT</span><h3 id="profit-panel-title">季度归母净利润</h3><p id="profit-unit"></p></div><div class="chart-controls profit-controls"><button type="button" data-profit-range="latest" class="selected">最近四季</button><button type="button" data-profit-range="all">全部季度</button></div></div><div class="profit-bars" id="profit-bars"></div><div class="profit-legend" id="profit-legend"></div></section>
         <section class="panel quote-panel"><div class="panel-title"><div><span class="eyebrow">MARKET SNAPSHOT</span><h3 id="quote-title">行情</h3></div></div><div class="quote-line"><span id="quote-price-label">股票价格</span><strong id="quote-a-price">—</strong></div><div class="quote-line"><span id="quote-shares-label">总股本</span><strong id="quote-shares">—</strong></div><div class="quote-line total"><span id="quote-cap-label">总市值</span><strong id="total-cap">—</strong></div><p id="quote-status" class="fine-print">正在获取行情…</p></section>
@@ -49,6 +55,7 @@
       <footer>估值笔记 · GitHub Pages <span>行情与研究预测分别标注来源及时间</span></footer>
     </main>
   </div>
+  <script src="./pe-history.js?v=1"></script>
   <script src="./stock-detail.js?v=20260927i"></script>
   <script src="./stock-charts.js?v=20260927c"></script>
 </body>
